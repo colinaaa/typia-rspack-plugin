@@ -34,22 +34,22 @@
     "test": "pnpm build && rstest run"
   },
   "devDependencies": {
-    "@microsoft/api-extractor": "^7.58.12",
-    "@rspack/core": "^2.1.7",
-    "@rslib/core": "^1.0.6",
-    "@rstest/core": "^0.11.5",
-    "@types/node": "^24.13.3",
-    "dprint": "^0.55.2",
+    "@microsoft/api-extractor": "^7.61.0",
+    "@rspack/core": "^2.3.7",
+    "@rslib/core": "^1.1.2",
+    "@rstest/core": "^0.12.6",
+    "@types/node": "^24.19.5",
+    "dprint": "^0.66.3",
     "rsbuild-plugin-publint": "^1.0.0",
     "typescript": "^6.0.3",
-    "typia": "^12.1.1"
+    "typia": "^12.2.1"
   },
   "peerDependencies": {
     "@rspack/core": "*",
     "typescript": "*",
     "typia": "*"
   },
-  "packageManager": "pnpm@11.18.0+sha512.33d83c77da82f49fba836925c6f1b841181ec3132b670639bd012f7075f5c7cf634c5f870147c19aae7478fac01df09d8892e880454896edd23ee9b33757563c",
+  "packageManager": "pnpm@11.29.1+sha512.c13adfdbf6ba9addb9714ca4dc9538819d49c16ed3f142ff1d509c259df825378f6884aa6c673b0c67ded5d08e7ca5e052393a4d638f72ef3981472989836c73",
   "engines": {
     "node": ">=18"
   }
